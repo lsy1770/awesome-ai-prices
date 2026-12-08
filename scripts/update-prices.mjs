@@ -12,6 +12,8 @@ export const TOP_OFFERS_PER_MODEL = 3;
 export const TOP_APPS_LIMIT = 15;
 export const TOP_SITE_PRODUCTS_LIMIT = 15;
 
+export const STATS_START_MARKER = "<!-- AIPRICEDB:STATS:START -->";
+export const STATS_END_MARKER = "<!-- AIPRICEDB:STATS:END -->";
 export const START_MARKER = "<!-- AIPRICEDB:TOP_MODELS:START -->";
 export const END_MARKER = "<!-- AIPRICEDB:TOP_MODELS:END -->";
 export const APP_START_MARKER = "<!-- AIPRICEDB:APP_PRICES:START -->";
@@ -399,15 +401,87 @@ function formatCny(value) {
   return `¥${value.toFixed(value < 1 ? 3 : 2)}`;
 }
 
-function formatOfferCell(offer, locale, utmCampaign) {
+function formatOfferCell(offer, locale, utmCampaign, rank = 0) {
   if (!offer) return "—";
   const prefix = locale === "en" ? "/en" : "";
   const url = `${SITE_URL}${prefix}/transit/${encodeURIComponent(offer.channelSlug)}?utm_source=github&utm_medium=readme&utm_campaign=${utmCampaign}`;
+  const medal = rank === 1 ? "🥇 " : rank === 2 ? "🥈 " : rank === 3 ? "🥉 " : "";
   const inStr = formatCny(offer.inputCnyPerMillion);
-  const outStr = offer.outputCnyPerMillion !== null ? `/${formatCny(offer.outputCnyPerMillion)}` : "";
-  const multStr = offer.compositeMultiplier !== null ? ` (${offer.compositeMultiplier.toFixed(2)}x)` : "";
+  const outStr = offer.outputCnyPerMillion !== null ? ` / ${formatCny(offer.outputCnyPerMillion)}` : "";
+  const multStr = offer.compositeMultiplier !== null ? ` \`${offer.compositeMultiplier.toFixed(2)}x\`` : "";
   const warn = offer.highCompletionRatio ? " ⚠️" : "";
-  return `[${escapeMd(offer.channelName)}](${url})<br>**${inStr}${outStr}**${multStr}${warn}`;
+  return `${medal}[${escapeMd(offer.channelName)}](${url})<br>**${inStr}${outStr}**${multStr}${warn}`;
+}
+
+export function renderStatsDashboard(modelsSnap, appsSnap, offersSnap, locale = "en") {
+  const isZh = locale === "zh-CN";
+  const models = modelsSnap?.models ?? [];
+  const apps = appsSnap?.apps ?? [];
+  const products = offersSnap?.products ?? [];
+
+  const uniqueGateways = new Set();
+  for (const m of models) {
+    for (const o of m.topOffers ?? []) {
+      if (o.channelSlug) uniqueGateways.add(o.channelSlug);
+    }
+  }
+
+  const bestApp = [...apps]
+    .filter((a) => a.maxSavingsPercent !== null && a.maxSavingsPercent > 0)
+    .sort((a, b) => (b.maxSavingsPercent ?? 0) - (a.maxSavingsPercent ?? 0))[0] ?? null;
+
+  const topModel = models[0] ?? null;
+  const topOffer = topModel?.topOffers?.[0] ?? null;
+  const topProduct = products[0] ?? null;
+  const fx = Number(modelsSnap?.usdToCnyRate ?? 7.2).toFixed(2);
+  const rawTime = modelsSnap?.generatedAt || appsSnap?.generatedAt || offersSnap?.generatedAt || null;
+  const syncLabel = rawTime ? `${rawTime.slice(0, 16).replace("T", " ")} UTC` : (isZh ? "等待首次同步" : "Pending first sync");
+
+  const badges = [
+    `![Models](https://img.shields.io/badge/${encodeURIComponent(isZh ? "旗舰模型" : "Flagship Models")}-${models.length}-0f766e?style=flat-square)`,
+    `![Apps](https://img.shields.io/badge/${encodeURIComponent(isZh ? "各区订阅" : "Regional Apps")}-${apps.length}-2563eb?style=flat-square)`,
+    `![Products](https://img.shields.io/badge/${encodeURIComponent(isZh ? "站内商品" : "Marketplace SKUs")}-${products.length}-7c3aed?style=flat-square)`,
+    `![FX](https://img.shields.io/badge/${encodeURIComponent("FX Rate")}-${encodeURIComponent(`1 USD ≈ ¥${fx}`)}-334155?style=flat-square)`,
+    `![Synced](https://img.shields.io/badge/${encodeURIComponent(isZh ? "同步时间" : "Last Sync")}-${encodeURIComponent(syncLabel)}-0284c7?style=flat-square)`,
+  ].join(" ");
+
+  if (isZh) {
+    const modelStat = topModel && topOffer
+      ? `**${escapeMd(topModel.displayModel)}**<br>最低 **${formatCny(topOffer.inputCnyPerMillion)}/1M**（${topModel.channelCount} 家比价）`
+      : "运行首次同步后更新";
+    const appStat = bestApp
+      ? `**${escapeMd(bestApp.name)}**<br>最低 **${formatCny(bestApp.lowestMonthlyCny)}/月**（省 **-${bestApp.maxSavingsPercent}%**）`
+      : "运行首次同步后更新";
+    const siteStat = topProduct
+      ? `**${escapeMd(topProduct.productName)}**<br>有货最低 **${formatCny(topProduct.lowestCny)}**（${topProduct.sourceCount} 家来源）`
+      : "运行首次同步后更新";
+
+    return [
+      `<p align="center">${badges}</p>`,
+      "",
+      "| 🚀 旗舰 API 榜单 | 🌍 全球低价订阅 | 🛒 站内有货底价 | 📡 同步概览 |",
+      "| :---: | :---: | :---: | :---: |",
+      `| ${modelStat} | ${appStat} | ${siteStat} | **${models.length}** 模型 · **${apps.length}** 应用<br>**${uniqueGateways.size}** 活跃低价中转 · **${products.length}** 热门商品 |`,
+    ].join("\n");
+  }
+
+  const modelStat = topModel && topOffer
+    ? `**${escapeMd(topModel.displayModel)}**<br>From **${formatCny(topOffer.inputCnyPerMillion)}/1M** (${topModel.channelCount} gateways)`
+    : "Updates after first sync";
+  const appStat = bestApp
+    ? `**${escapeMd(bestApp.name)}**<br>From **${formatCny(bestApp.lowestMonthlyCny)}/mo** (**-${bestApp.maxSavingsPercent}%** vs US)`
+    : "Updates after first sync";
+  const siteStat = topProduct
+    ? `**${escapeMd(topProduct.productName)}**<br>In-stock **${formatCny(topProduct.lowestCny)}** (${topProduct.sourceCount} sources)`
+    : "Updates after first sync";
+
+  return [
+    `<p align="center">${badges}</p>`,
+    "",
+    "| 🚀 Top API Highlight | 🌍 Best Regional Saving | 🛒 Marketplace Low | 📡 Sync Coverage |",
+    "| :---: | :---: | :---: | :---: |",
+    `| ${modelStat} | ${appStat} | ${siteStat} | **${models.length}** models · **${apps.length}** apps<br>**${uniqueGateways.size}** top gateways · **${products.length}** products |`,
+  ].join("\n");
 }
 
 export function renderMarkdownTable(snapshot, locale = "en") {
@@ -417,8 +491,8 @@ export function renderMarkdownTable(snapshot, locale = "en") {
 
   if (!snapshot.models || snapshot.models.length === 0) {
     return isZh
-      ? `> 暂无已同步报价，请配置 \`AIPRICEDB_API_KEY\` 后运行 \`npm run update\`，或直接访问 [AIPricedb 模型比价矩阵](${SITE_URL}/model-prices?utm_source=github&utm_medium=readme&utm_campaign=${utmCampaign})。`
-      : `> No synced quotes yet. Configure \`AIPRICEDB_API_KEY\` and run \`npm run update\`, or view live prices on [AIPricedb Model Price Matrix](${SITE_URL}/en/model-prices?utm_source=github&utm_medium=readme&utm_campaign=${utmCampaign}).`;
+      ? `> 今日榜单同步中，实时报价请访问 [AIPricedb 模型比价矩阵](${SITE_URL}/model-prices?utm_source=github&utm_medium=readme&utm_campaign=${utmCampaign})。`
+      : `> Daily snapshot is syncing. View live prices on [AIPricedb Model Price Matrix](${SITE_URL}/en/model-prices?utm_source=github&utm_medium=readme&utm_campaign=${utmCampaign}).`;
   }
 
   const updatedDate = snapshot.generatedAt ? snapshot.generatedAt.slice(0, 16).replace("T", " ") + " UTC" : "—";
@@ -438,7 +512,7 @@ export function renderMarkdownTable(snapshot, locale = "en") {
       ? `[全部 ${model.channelCount} 家](${modelUrl}) · [算账单](${calcUrl})`
       : `[All ${model.channelCount}](${modelUrl}) · [Calc](${calcUrl})`;
 
-    return `| [**${escapeMd(model.displayModel)}**](${modelUrl}) | ${escapeMd(model.vendor || "—")} | ${formatOfferCell(o1, locale, utmCampaign)} | ${formatOfferCell(o2, locale, utmCampaign)} | ${formatOfferCell(o3, locale, utmCampaign)} | ${moreText} |`;
+    return `| [**${escapeMd(model.displayModel)}**](${modelUrl}) | ${escapeMd(model.vendor || "—")} | ${formatOfferCell(o1, locale, utmCampaign, 1)} | ${formatOfferCell(o2, locale, utmCampaign, 2)} | ${formatOfferCell(o3, locale, utmCampaign, 3)} | ${moreText} |`;
   });
 
   return `${headerNote}${columns}\n${rows.join("\n")}`;
@@ -469,7 +543,7 @@ export function renderRegionalAppPricesTable(snapshot, locale = "en") {
         ? `**${formatCny(app.lowestMonthlyCny)}** ($${app.lowestMonthlyUsd.toFixed(2)})`
         : `**${formatCny(app.lowestMonthlyCny)}**`;
     const usStr = formatCny(app.usMonthlyCny);
-    const saveStr = app.maxSavingsPercent !== null && app.maxSavingsPercent > 0 ? `**-${app.maxSavingsPercent}%**` : "—";
+    const saveStr = app.maxSavingsPercent !== null && app.maxSavingsPercent > 0 ? `🔥 **-${app.maxSavingsPercent}%**` : "—";
     const more = isZh ? `[对比 ${app.regionCount} 个地区](${appUrl})` : `[Compare ${app.regionCount} regions](${appUrl})`;
 
     return `| [**${escapeMd(app.name)}**](${appUrl}) | ${escapeMd(app.lowestMonthlyPlanName || "—")} | ${regionLabel} | ${lowStr} | ${usStr} | ${saveStr} | ${more} |`;
@@ -629,11 +703,13 @@ async function main() {
   }
 
   let nextEn = readFileSync(readmeEnPath, "utf8");
+  nextEn = replaceMarkerBlock(nextEn, renderStatsDashboard(modelsSnapshot, appsSnapshot, offersSnapshot, "en"), STATS_START_MARKER, STATS_END_MARKER);
   nextEn = replaceMarkerBlock(nextEn, renderMarkdownTable(modelsSnapshot, "en"), START_MARKER, END_MARKER);
   nextEn = replaceMarkerBlock(nextEn, renderRegionalAppPricesTable(appsSnapshot, "en"), APP_START_MARKER, APP_END_MARKER);
   nextEn = replaceMarkerBlock(nextEn, renderSiteLowestOffersTable(offersSnapshot, "en"), SITE_START_MARKER, SITE_END_MARKER);
 
   let nextZh = readFileSync(readmeZhPath, "utf8");
+  nextZh = replaceMarkerBlock(nextZh, renderStatsDashboard(modelsSnapshot, appsSnapshot, offersSnapshot, "zh-CN"), STATS_START_MARKER, STATS_END_MARKER);
   nextZh = replaceMarkerBlock(nextZh, renderMarkdownTable(modelsSnapshot, "zh-CN"), START_MARKER, END_MARKER);
   nextZh = replaceMarkerBlock(nextZh, renderRegionalAppPricesTable(appsSnapshot, "zh-CN"), APP_START_MARKER, APP_END_MARKER);
   nextZh = replaceMarkerBlock(nextZh, renderSiteLowestOffersTable(offersSnapshot, "zh-CN"), SITE_START_MARKER, SITE_END_MARKER);

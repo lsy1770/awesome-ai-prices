@@ -10,6 +10,7 @@ import {
   renderMarkdownTable,
   renderRegionalAppPricesTable,
   renderSiteLowestOffersTable,
+  renderStatsDashboard,
   replaceMarkerBlock,
   START_MARKER,
 } from "../scripts/update-prices.mjs";
@@ -263,4 +264,9 @@ test("buildRegionalAppPricesSnapshot and buildSiteLowestOffersSnapshot aggregate
   assert.match(offersZh, /https:\/\/aipricedb\.com\/prices\/chatgpt-plus\?utm_source=github/);
   assert.match(offersZh, /¥89\.00/);
   assert.match(offersZh, /成品号 · Shop B/);
+
+  const statsZh = renderStatsDashboard({ generatedAt: "2026-12-08T01:00:00.000Z", usdToCnyRate: 7.2, models: [] }, appsSnap, offersSnap, "zh-CN");
+  assert.match(statsZh, /img\.shields\.io\/badge/);
+  assert.match(statsZh, /-32%/);
+  assert.match(statsZh, /¥89\.00/);
 });
