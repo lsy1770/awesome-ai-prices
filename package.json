@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Daily updated LLM API prices (Top 20 x Top 3), global regional AI subscription lows, and live marketplace lows, powered by AIPricedb.",
+  "description": "Daily updated LLM API prices, cheapest global AI subscription regions & live offers | 每日更新主流大模型 API、全球各区 AI 订阅与会员低价榜 (powered by AIPricedb)",
   "engines": {
     "node": ">=20.9.0"
   },
