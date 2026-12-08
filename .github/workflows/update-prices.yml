@@ -1,0 +1,49 @@
+name: Update AI API Prices
+
+on:
+  schedule:
+    # Runs daily at 01:00 UTC (09:00 Asia/Shanghai)
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-ai-api-prices
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Fetch Top 20 flagship models and render READMEs
+        env:
+          AIPRICEDB_API_URL: ${{ vars.AIPRICEDB_API_URL || 'https://aipricedb.com' }}
+          AIPRICEDB_API_KEY: ${{ secrets.AIPRICEDB_API_KEY }}
+          MODEL_PRICE_USD_TO_CNY_RATE: ${{ vars.MODEL_PRICE_USD_TO_CNY_RATE || '7.2' }}
+        run: npm run update
+
+      - name: Commit and push updated price tables
+        run: |
+          if git diff --quiet data/top-models.json README.md README_ZH.md; then
+            echo "No pricing changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/top-models.json README.md README_ZH.md
+          git commit -m "chore(prices): daily update $(date -u +'%Y-%m-%d')"
+          git push

@@ -1,0 +1,15 @@
+{
+  "name": "awesome-ai-api-prices",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily updated Top 20 flagship LLM API prices & Top 3 lowest-cost available gateways, powered by AIPricedb.",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "update": "node scripts/update-prices.mjs",
+    "render": "node scripts/update-prices.mjs --render-only",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
