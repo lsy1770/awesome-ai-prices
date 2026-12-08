@@ -1,4 +1,4 @@
-name: Update AI API Prices
+name: Update AI Prices
 
 on:
   schedule:
@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: update-ai-api-prices
+  group: update-ai-prices
   cancel-in-progress: false
 
 jobs:

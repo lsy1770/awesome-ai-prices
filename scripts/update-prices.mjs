@@ -412,7 +412,7 @@ function formatOfferCell(offer, locale, utmCampaign) {
 
 export function renderMarkdownTable(snapshot, locale = "en") {
   const isZh = locale === "zh-CN";
-  const utmCampaign = isZh ? "awesome_ai_api_prices_zh" : "awesome_ai_api_prices";
+  const utmCampaign = isZh ? "awesome_ai_prices_zh" : "awesome_ai_prices";
   const prefix = isZh ? "" : "/en";
 
   if (!snapshot.models || snapshot.models.length === 0) {
@@ -446,7 +446,7 @@ export function renderMarkdownTable(snapshot, locale = "en") {
 
 export function renderRegionalAppPricesTable(snapshot, locale = "en") {
   const isZh = locale === "zh-CN";
-  const utmCampaign = isZh ? "awesome_ai_api_prices_zh" : "awesome_ai_api_prices";
+  const utmCampaign = isZh ? "awesome_ai_prices_zh" : "awesome_ai_prices";
   const prefix = isZh ? "" : "/en";
 
   if (!snapshot?.apps || snapshot.apps.length === 0) {
@@ -480,7 +480,7 @@ export function renderRegionalAppPricesTable(snapshot, locale = "en") {
 
 export function renderSiteLowestOffersTable(snapshot, locale = "en") {
   const isZh = locale === "zh-CN";
-  const utmCampaign = isZh ? "awesome_ai_api_prices_zh" : "awesome_ai_api_prices";
+  const utmCampaign = isZh ? "awesome_ai_prices_zh" : "awesome_ai_prices";
 
   if (!snapshot?.products || snapshot.products.length === 0) {
     return isZh
@@ -527,7 +527,7 @@ async function fetchJson(url, apiKey) {
     headers: {
       Accept: "application/json",
       Authorization: `Bearer ${apiKey}`,
-      "User-Agent": "awesome-ai-api-prices-sync/1.1",
+      "User-Agent": "awesome-ai-prices-sync/1.1",
     },
     signal: AbortSignal.timeout(20_000),
   });

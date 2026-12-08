@@ -1,9 +1,9 @@
 {
-  "name": "awesome-ai-api-prices",
+  "name": "awesome-ai-prices",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Daily updated Top 20 flagship LLM API prices & Top 3 lowest-cost available gateways, powered by AIPricedb.",
+  "description": "Daily updated LLM API prices (Top 20 x Top 3), global regional AI subscription lows, and live marketplace lows, powered by AIPricedb.",
   "engines": {
     "node": ">=20.9.0"
   },
