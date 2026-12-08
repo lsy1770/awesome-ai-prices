@@ -438,11 +438,11 @@ export function renderStatsDashboard(modelsSnap, appsSnap, offersSnap, locale = 
   const syncLabel = rawTime ? `${rawTime.slice(0, 16).replace("T", " ")} UTC` : (isZh ? "等待首次同步" : "Pending first sync");
 
   const badges = [
-    `![Models](https://img.shields.io/badge/${encodeURIComponent(isZh ? "旗舰模型" : "Flagship Models")}-${models.length}-0f766e?style=flat-square)`,
-    `![Apps](https://img.shields.io/badge/${encodeURIComponent(isZh ? "各区订阅" : "Regional Apps")}-${apps.length}-2563eb?style=flat-square)`,
-    `![Products](https://img.shields.io/badge/${encodeURIComponent(isZh ? "站内商品" : "Marketplace SKUs")}-${products.length}-7c3aed?style=flat-square)`,
-    `![FX](https://img.shields.io/badge/${encodeURIComponent("FX Rate")}-${encodeURIComponent(`1 USD ≈ ¥${fx}`)}-334155?style=flat-square)`,
-    `![Synced](https://img.shields.io/badge/${encodeURIComponent(isZh ? "同步时间" : "Last Sync")}-${encodeURIComponent(syncLabel)}-0284c7?style=flat-square)`,
+    `<img alt="Models" src="https://img.shields.io/badge/${encodeURIComponent(isZh ? "旗舰模型" : "Flagship Models")}-${models.length}-0f766e?style=flat-square">`,
+    `<img alt="Apps" src="https://img.shields.io/badge/${encodeURIComponent(isZh ? "各区订阅" : "Regional Apps")}-${apps.length}-2563eb?style=flat-square">`,
+    `<img alt="Products" src="https://img.shields.io/badge/${encodeURIComponent(isZh ? "站内商品" : "Marketplace SKUs")}-${products.length}-7c3aed?style=flat-square">`,
+    `<img alt="FX" src="https://img.shields.io/badge/${encodeURIComponent("FX Rate")}-${encodeURIComponent(`1 USD ≈ ¥${fx}`)}-334155?style=flat-square">`,
+    `<img alt="Synced" src="https://img.shields.io/badge/${encodeURIComponent(isZh ? "同步时间" : "Last Sync")}-${encodeURIComponent(syncLabel)}-0284c7?style=flat-square">`,
   ].join(" ");
 
   if (isZh) {

@@ -45,7 +45,7 @@
 ## 📊 Live Snapshot Stats
 
 <!-- AIPRICEDB:STATS:START -->
-<p align="center">![Models](https://img.shields.io/badge/Flagship%20Models-0-0f766e?style=flat-square) ![Apps](https://img.shields.io/badge/Regional%20Apps-0-2563eb?style=flat-square) ![Products](https://img.shields.io/badge/Marketplace%20SKUs-0-7c3aed?style=flat-square) ![FX](https://img.shields.io/badge/FX%20Rate-1%20USD%20%E2%89%88%20%C2%A57.20-334155?style=flat-square) ![Synced](https://img.shields.io/badge/Last%20Sync-Pending%20first%20sync-0284c7?style=flat-square)</p>
+<p align="center"><img alt="Models" src="https://img.shields.io/badge/Flagship%20Models-0-0f766e?style=flat-square"> <img alt="Apps" src="https://img.shields.io/badge/Regional%20Apps-0-2563eb?style=flat-square"> <img alt="Products" src="https://img.shields.io/badge/Marketplace%20SKUs-0-7c3aed?style=flat-square"> <img alt="FX" src="https://img.shields.io/badge/FX%20Rate-1%20USD%20%E2%89%88%20%C2%A57.20-334155?style=flat-square"> <img alt="Synced" src="https://img.shields.io/badge/Last%20Sync-Pending%20first%20sync-0284c7?style=flat-square"></p>
 
 | 🚀 Top API Highlight | 🌍 Best Regional Saving | 🛒 Marketplace Low | 📡 Sync Coverage |
 | :---: | :---: | :---: | :---: |

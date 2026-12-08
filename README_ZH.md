@@ -45,7 +45,7 @@
 ## 📊 实时数据概览
 
 <!-- AIPRICEDB:STATS:START -->
-<p align="center">![Models](https://img.shields.io/badge/%E6%97%97%E8%88%B0%E6%A8%A1%E5%9E%8B-0-0f766e?style=flat-square) ![Apps](https://img.shields.io/badge/%E5%90%84%E5%8C%BA%E8%AE%A2%E9%98%85-0-2563eb?style=flat-square) ![Products](https://img.shields.io/badge/%E7%AB%99%E5%86%85%E5%95%86%E5%93%81-0-7c3aed?style=flat-square) ![FX](https://img.shields.io/badge/FX%20Rate-1%20USD%20%E2%89%88%20%C2%A57.20-334155?style=flat-square) ![Synced](https://img.shields.io/badge/%E5%90%8C%E6%AD%A5%E6%97%B6%E9%97%B4-%E7%AD%89%E5%BE%85%E9%A6%96%E6%AC%A1%E5%90%8C%E6%AD%A5-0284c7?style=flat-square)</p>
+<p align="center"><img alt="Models" src="https://img.shields.io/badge/%E6%97%97%E8%88%B0%E6%A8%A1%E5%9E%8B-0-0f766e?style=flat-square"> <img alt="Apps" src="https://img.shields.io/badge/%E5%90%84%E5%8C%BA%E8%AE%A2%E9%98%85-0-2563eb?style=flat-square"> <img alt="Products" src="https://img.shields.io/badge/%E7%AB%99%E5%86%85%E5%95%86%E5%93%81-0-7c3aed?style=flat-square"> <img alt="FX" src="https://img.shields.io/badge/FX%20Rate-1%20USD%20%E2%89%88%20%C2%A57.20-334155?style=flat-square"> <img alt="Synced" src="https://img.shields.io/badge/%E5%90%8C%E6%AD%A5%E6%97%B6%E9%97%B4-%E7%AD%89%E5%BE%85%E9%A6%96%E6%AC%A1%E5%90%8C%E6%AD%A5-0284c7?style=flat-square"></p>
 
 | 🚀 旗舰 API 榜单 | 🌍 全球低价订阅 | 🛒 站内有货底价 | 📡 同步概览 |
 | :---: | :---: | :---: | :---: |
