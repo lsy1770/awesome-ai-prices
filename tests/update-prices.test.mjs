@@ -1,11 +1,15 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  buildRegionalAppPricesSnapshot,
+  buildSiteLowestOffersSnapshot,
   buildTopModelsSnapshot,
   deriveEffectiveCnyCost,
   END_MARKER,
   modelLandingSlug,
   renderMarkdownTable,
+  renderRegionalAppPricesTable,
+  renderSiteLowestOffersTable,
   replaceMarkerBlock,
   START_MARKER,
 } from "../scripts/update-prices.mjs";
@@ -177,4 +181,86 @@ test("modelLandingSlug and deriveEffectiveCnyCost handle reserved slugs and rati
   assert.equal(Number(ratioCost.inputCnyPerMillion.toFixed(2)), 7.2);
   assert.equal(Number(ratioCost.outputCnyPerMillion.toFixed(2)), 36);
   assert.equal(ratioCost.highCompletionRatio, false);
+});
+
+test("buildRegionalAppPricesSnapshot and buildSiteLowestOffersSnapshot aggregate lows and render UTM links", () => {
+  const appsSnap = buildRegionalAppPricesSnapshot([
+    {
+      appStoreId: "6448311069",
+      slug: "chatgpt",
+      name: "ChatGPT",
+      developer: "OpenAI",
+      status: "active",
+      demo: false,
+      sortOrder: 1,
+      planCount: 4,
+      regionCount: 15,
+      lowestMonthlyPlanName: "ChatGPT Plus",
+      lowestMonthlyCnyMinor: 9800,
+      lowestMonthlyUsdMinor: 1360,
+      lowestMonthlyRegionCode: "NG",
+      lowestMonthlyRegionName: "尼日利亚",
+      usMonthlyCnyMinor: 14400,
+      maxSavingsPercent: 32,
+      lastCollectedAt: "2026-12-08T00:00:00.000Z",
+    },
+    {
+      appStoreId: "demo-1",
+      slug: "demo",
+      name: "Demo App",
+      status: "active",
+      demo: true,
+      planCount: 2,
+      lowestMonthlyCnyMinor: 100,
+    },
+  ]);
+
+  assert.equal(appsSnap.apps.length, 1);
+  assert.equal(appsSnap.apps[0].lowestMonthlyCny, 98);
+  const appsZh = renderRegionalAppPricesTable(appsSnap, "zh-CN");
+  assert.match(appsZh, /https:\/\/aipricedb\.com\/app-prices\/6448311069\?utm_source=github/);
+  assert.match(appsZh, /-32%/);
+  assert.match(appsZh, /¥98\.00/);
+
+  const offersSnap = buildSiteLowestOffersSnapshot([
+    {
+      productFamily: "chatgpt",
+      productTier: "chatgpt-plus",
+      productForm: "recharge",
+      provider: "Shop A",
+      availability: "available",
+      demo: false,
+      price: { amountMinor: 11800, currency: "CNY", period: "month" },
+      observedAt: "2026-12-08T00:00:00.000Z",
+    },
+    {
+      productFamily: "chatgpt",
+      productTier: "chatgpt-plus",
+      productForm: "ready-account",
+      provider: "Shop B",
+      availability: "available",
+      demo: false,
+      price: { amountMinor: 8900, currency: "CNY", period: "month" },
+      observedAt: "2026-12-08T00:10:00.000Z",
+    },
+    {
+      productFamily: "chatgpt",
+      productTier: "chatgpt-plus",
+      productForm: "ready-account",
+      provider: "OutOfStock Shop",
+      availability: "unavailable",
+      demo: false,
+      price: { amountMinor: 100, currency: "CNY", period: "month" },
+      observedAt: "2026-12-08T00:10:00.000Z",
+    },
+  ]);
+
+  assert.equal(offersSnap.products.length, 1);
+  assert.equal(offersSnap.products[0].slug, "chatgpt-plus");
+  assert.equal(offersSnap.products[0].lowestCny, 89);
+  assert.equal(offersSnap.products[0].sourceCount, 2);
+  const offersZh = renderSiteLowestOffersTable(offersSnap, "zh-CN");
+  assert.match(offersZh, /https:\/\/aipricedb\.com\/prices\/chatgpt-plus\?utm_source=github/);
+  assert.match(offersZh, /¥89\.00/);
+  assert.match(offersZh, /成品号 · Shop B/);
 });
