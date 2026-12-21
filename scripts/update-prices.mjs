@@ -606,7 +606,13 @@ async function fetchJson(url, apiKey) {
     signal: AbortSignal.timeout(20_000),
   });
   if (!response.ok) {
-    throw new Error(`AIPRICEDB_API_HTTP_${response.status}:${url}`);
+    let detail = "";
+    try {
+      detail = (await response.text()).replace(/\s+/g, " ").trim().slice(0, 200);
+    } catch {
+      // ignore body read errors
+    }
+    throw new Error(`AIPRICEDB_API_HTTP_${response.status}:${url}${detail ? ` — ${detail}` : ""}`);
   }
   return response.json();
 }
@@ -634,19 +640,20 @@ async function fetchRegionalApps({ apiBaseUrl, apiKey }) {
   return Array.isArray(payload?.data?.items) ? payload.data.items : [];
 }
 
-async function fetchSiteOffers({ apiBaseUrl, apiKey, maxPages = 4 }) {
+async function fetchSiteOffers({ apiBaseUrl, apiKey, maxPages = 8 }) {
   const base = apiBaseUrl.replace(/\/+$/, "");
+  const pageSize = 50;
   const allOffers = [];
   for (let page = 1; page <= maxPages; page += 1) {
     const payload = await fetchJson(
-      `${base}/api/v1/offers?pagination=1&stock=available&pageSize=100&page=${page}`,
+      `${base}/api/v1/offers?pagination=1&stock=available&pageSize=${pageSize}&page=${page}`,
       apiKey,
     );
     const pageData = payload?.data;
     const items = Array.isArray(pageData?.items) ? pageData.items : [];
     allOffers.push(...items);
     const total = Number(pageData?.total ?? items.length);
-    if (items.length < 100 || allOffers.length >= total) break;
+    if (items.length < pageSize || allOffers.length >= total) break;
   }
   return allOffers;
 }
