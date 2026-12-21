@@ -45,11 +45,11 @@
 ## 📊 实时数据概览
 
 <!-- AIPRICEDB:STATS:START -->
-<p align="center"><img alt="Models" src="https://img.shields.io/badge/%E6%97%97%E8%88%B0%E6%A8%A1%E5%9E%8B-0-0f766e?style=flat-square"> <img alt="Apps" src="https://img.shields.io/badge/%E5%90%84%E5%8C%BA%E8%AE%A2%E9%98%85-0-2563eb?style=flat-square"> <img alt="Products" src="https://img.shields.io/badge/%E7%AB%99%E5%86%85%E5%95%86%E5%93%81-0-7c3aed?style=flat-square"> <img alt="FX" src="https://img.shields.io/badge/FX%20Rate-1%20USD%20%E2%89%88%20%C2%A57.20-334155?style=flat-square"> <img alt="Synced" src="https://img.shields.io/badge/%E5%90%8C%E6%AD%A5%E6%97%B6%E9%97%B4-%E7%AD%89%E5%BE%85%E9%A6%96%E6%AC%A1%E5%90%8C%E6%AD%A5-0284c7?style=flat-square"></p>
+<p align="center"><img alt="Models" src="https://img.shields.io/badge/%E6%97%97%E8%88%B0%E6%A8%A1%E5%9E%8B-7-0f766e?style=flat-square"> <img alt="Apps" src="https://img.shields.io/badge/%E5%90%84%E5%8C%BA%E8%AE%A2%E9%98%85-7-2563eb?style=flat-square"> <img alt="Products" src="https://img.shields.io/badge/%E7%AB%99%E5%86%85%E5%95%86%E5%93%81-15-7c3aed?style=flat-square"> <img alt="FX" src="https://img.shields.io/badge/FX%20Rate-1%20USD%20%E2%89%88%20%C2%A57.20-334155?style=flat-square"> <img alt="Synced" src="https://img.shields.io/badge/%E5%90%8C%E6%AD%A5%E6%97%B6%E9%97%B4-2026-12-21%2002%3A07%20UTC-0284c7?style=flat-square"></p>
 
 | 🚀 旗舰 API 榜单 | 🌍 全球低价订阅 | 🛒 站内有货底价 | 📡 同步概览 |
 | :---: | :---: | :---: | :---: |
-| 运行首次同步后更新 | 运行首次同步后更新 | 运行首次同步后更新 | **0** 模型 · **0** 应用<br>**0** 活跃低价中转 · **0** 热门商品 |
+| **gpt-5.5**<br>最低 **¥4.00/1M**（1 家比价） | **ChatGPT**<br>最低 **¥104.49/月**（省 **-46%**） | **ChatGPT Plus**<br>有货最低 **¥12.00**（7 家来源） | **7** 模型 · **7** 应用<br>**1** 活跃低价中转 · **15** 热门商品 |
 <!-- AIPRICEDB:STATS:END -->
 
 ---
@@ -60,7 +60,17 @@
 > 点击任意模型名称，直达主站查看**全部中转商报价、近 7 天端点可用率、缓存价与实时检测状态**。
 
 <!-- AIPRICEDB:TOP_MODELS:START -->
-> 今日榜单同步中，实时报价请访问 [AIPricedb 模型比价矩阵](https://aipricedb.com/model-prices?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh)。
+> 最后同步：**2026-12-21 02:07 UTC** · 参考汇率 `1 USD ≈ ¥7.20` · 倍率渠道按 `1x = $2.00 / 1M` 输入折算（⚠️ 表示输出倍率 > 10x）
+
+| 模型 | 厂商 | Top 1 最低价 (¥/1M) | Top 2 (¥/1M) | Top 3 (¥/1M) | 更多渠道与测算 |
+| --- | --- | --- | --- | --- | --- |
+| [**gpt-5.5**](https://aipricedb.com/model-prices/gpt-5.5?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | OpenAI | 🥇 [ACS Gateway](https://aipricedb.com/transit/submission-e2728010dbf9449ea82b920ffa125472?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh)<br>**¥4.00 / ¥24.00** `0.11x` | — | — | [全部 1 家](https://aipricedb.com/model-prices/gpt-5.5?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) · [算账单](https://aipricedb.com/calculator?model=gpt-5.5&utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**gpt-5.6-luna**](https://aipricedb.com/model-prices/gpt-5.6-luna?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | OpenAI | 🥇 [ACS Gateway](https://aipricedb.com/transit/submission-e2728010dbf9449ea82b920ffa125472?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh)<br>**¥0.160 / ¥0.960** `0.11x` | — | — | [全部 1 家](https://aipricedb.com/model-prices/gpt-5.6-luna?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) · [算账单](https://aipricedb.com/calculator?model=gpt-5.6-luna&utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**gpt-5.6-sol**](https://aipricedb.com/model-prices/gpt-5.6-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | OpenAI | 🥇 [ACS Gateway](https://aipricedb.com/transit/submission-e2728010dbf9449ea82b920ffa125472?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh)<br>**¥3.20 / ¥16.00** `0.11x` | — | — | [全部 1 家](https://aipricedb.com/model-prices/gpt-5.6-sol?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) · [算账单](https://aipricedb.com/calculator?model=gpt-5.6-sol&utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**gpt-5.6-terra**](https://aipricedb.com/model-prices/gpt-5.6-terra?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | OpenAI | 🥇 [ACS Gateway](https://aipricedb.com/transit/submission-e2728010dbf9449ea82b920ffa125472?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh)<br>**¥1.60 / ¥9.60** `0.11x` | — | — | [全部 1 家](https://aipricedb.com/model-prices/gpt-5.6-terra?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) · [算账单](https://aipricedb.com/calculator?model=gpt-5.6-terra&utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**gpt-6-astra**](https://aipricedb.com/model-prices/gpt-6-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | OpenAI | 🥇 [ACS Gateway](https://aipricedb.com/transit/submission-e2728010dbf9449ea82b920ffa125472?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh)<br>**¥8.00 / ¥40.00** `0.11x` | — | — | [全部 1 家](https://aipricedb.com/model-prices/gpt-6-astra?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) · [算账单](https://aipricedb.com/calculator?model=gpt-6-astra&utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**gpt-6-luna**](https://aipricedb.com/model-prices/gpt-6-luna?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | OpenAI | 🥇 [ACS Gateway](https://aipricedb.com/transit/submission-e2728010dbf9449ea82b920ffa125472?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh)<br>**¥0.100 / ¥0.500** `0.14x` | — | — | [全部 1 家](https://aipricedb.com/model-prices/gpt-6-luna?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) · [算账单](https://aipricedb.com/calculator?model=gpt-6-luna&utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**gpt-image-2**](https://aipricedb.com/model-prices/gpt-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | OpenAI | 🥇 [ACS Gateway](https://aipricedb.com/transit/submission-e2728010dbf9449ea82b920ffa125472?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh)<br>**¥6.40 / ¥24.00** `0.11x` | — | — | [全部 1 家](https://aipricedb.com/model-prices/gpt-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) · [算账单](https://aipricedb.com/calculator?model=gpt-image-2&utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
 <!-- AIPRICEDB:TOP_MODELS:END -->
 
 ---
@@ -71,7 +81,15 @@
 > 点击应用名称可查看**全部国家/地区汇率折算与年付套餐**。
 
 <!-- AIPRICEDB:APP_PRICES:START -->
-> 暂无已同步地区订阅数据，查看实时全球各区价格请访问 [AIPricedb 各区订阅比价](https://aipricedb.com/app-prices?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh)。
+| 应用 | 最低月付套餐 | 全球最低价区 | 最低价 (折算) | 美区参考价 | 最高可省 | 各区详情 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [**ChatGPT**](https://aipricedb.com/app-prices/6448311069?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | ChatGPT Plus | 菲律宾 (PH) | **¥104.49** ($15.56) | ¥134.20 | 🔥 **-46%** | [对比 32 个地区](https://aipricedb.com/app-prices/6448311069?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Claude by Anthropic**](https://aipricedb.com/app-prices/6473753684?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | Claude Pro - Monthly | 巴基斯坦 (PK) | **¥118.90** ($17.71) | ¥134.27 | 🔥 **-38%** | [对比 32 个地区](https://aipricedb.com/app-prices/6473753684?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Google Gemini**](https://aipricedb.com/app-prices/6477489729?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | Google AI Pro (5 TB) | 巴西 (BR) | **¥114.70** ($17.09) | ¥134.20 | 🔥 **-34%** | [对比 34 个地区](https://aipricedb.com/app-prices/6477489729?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Grok**](https://aipricedb.com/app-prices/6670324846?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | SuperGrok | 土耳其 (TR) | **¥169.84** ($25.30) | ¥201.41 | 🔥 **-37%** | [对比 33 个地区](https://aipricedb.com/app-prices/6670324846?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Perplexity: AI Search**](https://aipricedb.com/app-prices/1668000334?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | Perplexity Pro | 菲律宾 (PH) | **¥104.49** ($15.56) | ¥134.27 | 🔥 **-46%** | [对比 34 个地区](https://aipricedb.com/app-prices/1668000334?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Poe – Fast AI Chat**](https://aipricedb.com/app-prices/1640745955?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | Poe Monthly Subscription | 土耳其 (TR) | **¥104.51** ($15.57) | ¥134.20 | 🔥 **-46%** | [对比 28 个地区](https://aipricedb.com/app-prices/1640745955?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Notion: Notes, Tasks, AI**](https://aipricedb.com/app-prices/1232780281?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | Notion – Plus 月度计划 | 土耳其 (TR) | **¥65.32** ($9.73) | ¥80.50 | 🔥 **-44%** | [对比 34 个地区](https://aipricedb.com/app-prices/1232780281?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
 <!-- AIPRICEDB:APP_PRICES:END -->
 
 ---
@@ -81,7 +99,23 @@
 > 汇总 AIPricedb 站内当前**有货**的热门 AI 会员、代充、激活码（CDK）与成品号最低价及来源数。
 
 <!-- AIPRICEDB:SITE_OFFERS:START -->
-> 暂无已同步站内商品数据，查看实时报价与库存请访问 [AIPricedb AI 会员与账号价格大全](https://aipricedb.com/prices?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh)。
+| 商品 | 当前有货最低价 | 最低价形态 / 来源 | 有货报价数 | 全渠道比价 |
+| --- | --- | --- | --- | --- |
+| [**ChatGPT Plus**](https://aipricedb.com/prices/chatgpt-plus?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥12.00** | 成品号 · 牛牛ai专卖店 | 17 | [对比 7 家渠道](https://aipricedb.com/prices/chatgpt-plus?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Supergrok Heavy**](https://aipricedb.com/prices/supergrok-heavy?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥608.00** | 成品号 · 牛牛ai专卖店 | 5 | [对比 4 家渠道](https://aipricedb.com/prices/supergrok-heavy?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Ai 44bcc4de408a811d3120196e829251d0a258c9ae**](https://aipricedb.com/prices/ai-44bcc4de408a811d3120196e829251d0a258c9ae?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥31.00** | 激活码 · AI 小店 | 3 | [对比 3 家渠道](https://aipricedb.com/prices/ai-44bcc4de408a811d3120196e829251d0a258c9ae?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Ai C1aaf692effb71418ae76e971f994662692607c9**](https://aipricedb.com/prices/ai-c1aaf692effb71418ae76e971f994662692607c9?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥609.00** | 代充 · 数卡星球 | 3 | [对比 2 家渠道](https://aipricedb.com/prices/ai-c1aaf692effb71418ae76e971f994662692607c9?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Ai Ed17dd44897712e47602d816a5e866c6070f4bf0**](https://aipricedb.com/prices/ai-ed17dd44897712e47602d816a5e866c6070f4bf0?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥3010.00** | 代充 · 账号制造者 | 3 | [对比 3 家渠道](https://aipricedb.com/prices/ai-ed17dd44897712e47602d816a5e866c6070f4bf0?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Ai F64efd585e8dfc365cd12e1c01bab92e0eefa2ec**](https://aipricedb.com/prices/ai-f64efd585e8dfc365cd12e1c01bab92e0eefa2ec?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥165.00** | 代充 · 账号制造者 | 3 | [对比 3 家渠道](https://aipricedb.com/prices/ai-f64efd585e8dfc365cd12e1c01bab92e0eefa2ec?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**ChatGPT Pro 20x**](https://aipricedb.com/prices/chatgpt-pro-20x?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥1000.00** | 代充 · LBB168卡网 | 3 | [对比 3 家渠道](https://aipricedb.com/prices/chatgpt-pro-20x?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Claude Pro**](https://aipricedb.com/prices/claude-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥118.90** | 官方订阅 · Claude · App Store Price | 3 | [对比 3 家渠道](https://aipricedb.com/prices/claude-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Google Ai Ultra 20x**](https://aipricedb.com/prices/google-ai-ultra-20x?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥840.00** | 成品号 · 牛牛ai专卖店 | 3 | [对比 3 家渠道](https://aipricedb.com/prices/google-ai-ultra-20x?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**ChatGPT Pro 5x**](https://aipricedb.com/prices/chatgpt-pro-5x?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥600.00** | 代充 · LBB168卡网 | 2 | [对比 2 家渠道](https://aipricedb.com/prices/chatgpt-pro-5x?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Claude Max 20x**](https://aipricedb.com/prices/claude-max-20x?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥1469.37** | 官方订阅 · Claude · App Store Price | 2 | [对比 2 家渠道](https://aipricedb.com/prices/claude-max-20x?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Google Ai Plus**](https://aipricedb.com/prices/google-ai-plus?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥29.58** | 官方订阅 · Gemini · App Store Price | 2 | [对比 1 家渠道](https://aipricedb.com/prices/google-ai-plus?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Google Ai Pro**](https://aipricedb.com/prices/google-ai-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥114.70** | 官方订阅 · Gemini · App Store Price | 2 | [对比 1 家渠道](https://aipricedb.com/prices/google-ai-pro?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Google Ai Ultra**](https://aipricedb.com/prices/google-ai-ultra?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥596.16** | 官方订阅 · Gemini · App Store Price | 2 | [对比 1 家渠道](https://aipricedb.com/prices/google-ai-ultra?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
+| [**Supergrok**](https://aipricedb.com/prices/supergrok?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) | **¥169.84** | 官方订阅 · Grok · App Store Price | 2 | [对比 1 家渠道](https://aipricedb.com/prices/supergrok?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh) |
 <!-- AIPRICEDB:SITE_OFFERS:END -->
 
 ---

@@ -1,8 +1,177 @@
 {
-  "generatedAt": null,
+  "generatedAt": "2026-12-21T02:07:19.749Z",
   "usdToCnyRate": 7.2,
   "source": "https://aipricedb.com",
   "modelLimit": 20,
   "offersPerModelLimit": 3,
-  "models": []
+  "models": [
+    {
+      "slug": "gpt-5.5",
+      "displayModel": "gpt-5.5",
+      "vendor": "OpenAI",
+      "channelCount": 1,
+      "availableChannelCount": 1,
+      "latestObservedAt": "2026-09-10T15:13:04.796Z",
+      "topOffers": [
+        {
+          "channelName": "ACS Gateway",
+          "channelSlug": "submission-e2728010dbf9449ea82b920ffa125472",
+          "groupId": "plan:13:codex-plus",
+          "pricingMode": "token_price",
+          "availability": "available",
+          "compositeMultiplier": 0.11111111,
+          "inputCnyPerMillion": 4,
+          "outputCnyPerMillion": 24,
+          "blendedCnyPerMillion": 10,
+          "basis": "usd_fx",
+          "highCompletionRatio": false,
+          "observedAt": "2026-09-10T15:13:04.796Z"
+        }
+      ]
+    },
+    {
+      "slug": "gpt-5.6-luna",
+      "displayModel": "gpt-5.6-luna",
+      "vendor": "OpenAI",
+      "channelCount": 1,
+      "availableChannelCount": 1,
+      "latestObservedAt": "2026-09-23T00:29:17.698Z",
+      "topOffers": [
+        {
+          "channelName": "ACS Gateway",
+          "channelSlug": "submission-e2728010dbf9449ea82b920ffa125472",
+          "groupId": "plan:12:gpt-5.6-luna",
+          "pricingMode": "token_price",
+          "availability": "available",
+          "compositeMultiplier": 0.11111111,
+          "inputCnyPerMillion": 0.16,
+          "outputCnyPerMillion": 0.96,
+          "blendedCnyPerMillion": 0.4,
+          "basis": "usd_fx",
+          "highCompletionRatio": false,
+          "observedAt": "2026-09-23T00:29:17.698Z"
+        }
+      ]
+    },
+    {
+      "slug": "gpt-5.6-sol",
+      "displayModel": "gpt-5.6-sol",
+      "vendor": "OpenAI",
+      "channelCount": 1,
+      "availableChannelCount": 1,
+      "latestObservedAt": "2026-09-10T15:13:04.796Z",
+      "topOffers": [
+        {
+          "channelName": "ACS Gateway",
+          "channelSlug": "submission-e2728010dbf9449ea82b920ffa125472",
+          "groupId": "plan:11:codex-plus",
+          "pricingMode": "token_price",
+          "availability": "available",
+          "compositeMultiplier": 0.11111111,
+          "inputCnyPerMillion": 3.2,
+          "outputCnyPerMillion": 16,
+          "blendedCnyPerMillion": 7.04,
+          "basis": "usd_fx",
+          "highCompletionRatio": false,
+          "observedAt": "2026-09-10T15:13:04.796Z"
+        }
+      ]
+    },
+    {
+      "slug": "gpt-5.6-terra",
+      "displayModel": "gpt-5.6-terra",
+      "vendor": "OpenAI",
+      "channelCount": 1,
+      "availableChannelCount": 1,
+      "latestObservedAt": "2026-09-10T15:13:04.796Z",
+      "topOffers": [
+        {
+          "channelName": "ACS Gateway",
+          "channelSlug": "submission-e2728010dbf9449ea82b920ffa125472",
+          "groupId": "plan:13:codex-plus",
+          "pricingMode": "token_price",
+          "availability": "available",
+          "compositeMultiplier": 0.11111111,
+          "inputCnyPerMillion": 1.6,
+          "outputCnyPerMillion": 9.6,
+          "blendedCnyPerMillion": 4,
+          "basis": "usd_fx",
+          "highCompletionRatio": false,
+          "observedAt": "2026-09-10T15:13:04.796Z"
+        }
+      ]
+    },
+    {
+      "slug": "gpt-6-astra",
+      "displayModel": "gpt-6-astra",
+      "vendor": "OpenAI",
+      "channelCount": 1,
+      "availableChannelCount": 1,
+      "latestObservedAt": "2026-09-10T15:13:04.796Z",
+      "topOffers": [
+        {
+          "channelName": "ACS Gateway",
+          "channelSlug": "submission-e2728010dbf9449ea82b920ffa125472",
+          "groupId": "plan:13:codex-plus",
+          "pricingMode": "token_price",
+          "availability": "available",
+          "compositeMultiplier": 0.11111111,
+          "inputCnyPerMillion": 8,
+          "outputCnyPerMillion": 40,
+          "blendedCnyPerMillion": 17.6,
+          "basis": "usd_fx",
+          "highCompletionRatio": false,
+          "observedAt": "2026-09-10T15:13:04.796Z"
+        }
+      ]
+    },
+    {
+      "slug": "gpt-6-luna",
+      "displayModel": "gpt-6-luna",
+      "vendor": "OpenAI",
+      "channelCount": 1,
+      "availableChannelCount": 1,
+      "latestObservedAt": "2026-11-14T13:23:18.059Z",
+      "topOffers": [
+        {
+          "channelName": "ACS Gateway",
+          "channelSlug": "submission-e2728010dbf9449ea82b920ffa125472",
+          "groupId": "plan:14:default",
+          "pricingMode": "token_price",
+          "availability": "available",
+          "compositeMultiplier": 0.13888889,
+          "inputCnyPerMillion": 0.1,
+          "outputCnyPerMillion": 0.5,
+          "blendedCnyPerMillion": 0.22,
+          "basis": "usd_fx",
+          "highCompletionRatio": false,
+          "observedAt": "2026-11-14T13:23:18.059Z"
+        }
+      ]
+    },
+    {
+      "slug": "gpt-image-2",
+      "displayModel": "gpt-image-2",
+      "vendor": "OpenAI",
+      "channelCount": 1,
+      "availableChannelCount": 1,
+      "latestObservedAt": "2026-08-24T09:44:41.008Z",
+      "topOffers": [
+        {
+          "channelName": "ACS Gateway",
+          "channelSlug": "submission-e2728010dbf9449ea82b920ffa125472",
+          "groupId": "plan:12:codex-plus",
+          "pricingMode": "token_price",
+          "availability": "available",
+          "compositeMultiplier": 0.11111111,
+          "inputCnyPerMillion": 6.4,
+          "outputCnyPerMillion": 24,
+          "blendedCnyPerMillion": 11.68,
+          "basis": "usd_fx",
+          "highCompletionRatio": false,
+          "observedAt": "2026-08-24T09:44:41.008Z"
+        }
+      ]
+    }
+  ]
 }
