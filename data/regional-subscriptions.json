@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:10:30.295Z",
+  "generatedAt": "2026-12-23T06:44:59.560Z",
   "source": "https://aipricedb.com",
   "limit": 15,
   "apps": [
@@ -11,13 +11,13 @@
       "planCount": 11,
       "regionCount": 32,
       "lowestMonthlyPlanName": "ChatGPT Plus",
-      "lowestMonthlyCny": 104.46,
-      "lowestMonthlyUsd": 15.57,
+      "lowestMonthlyCny": 104.36,
+      "lowestMonthlyUsd": 15.55,
       "lowestMonthlyRegionCode": "PH",
       "lowestMonthlyRegionName": "菲律宾",
-      "usMonthlyCny": 134.1,
-      "maxSavingsPercent": 46,
-      "lastCollectedAt": "2026-12-21T10:23:07.052Z"
+      "usMonthlyCny": 134.17,
+      "maxSavingsPercent": 47,
+      "lastCollectedAt": "2026-12-22T10:23:43.495Z"
     },
     {
       "appStoreId": "6473753684",
@@ -27,13 +27,13 @@
       "planCount": 14,
       "regionCount": 32,
       "lowestMonthlyPlanName": "Claude Pro - Monthly",
-      "lowestMonthlyCny": 118.8,
-      "lowestMonthlyUsd": 17.71,
+      "lowestMonthlyCny": 118.93,
+      "lowestMonthlyUsd": 17.72,
       "lowestMonthlyRegionCode": "PK",
       "lowestMonthlyRegionName": "巴基斯坦",
-      "usMonthlyCny": 134.17,
+      "usMonthlyCny": 134.24,
       "maxSavingsPercent": 39,
-      "lastCollectedAt": "2026-12-21T10:23:07.052Z"
+      "lastCollectedAt": "2026-12-22T10:23:43.495Z"
     },
     {
       "appStoreId": "6477489729",
@@ -43,13 +43,13 @@
       "planCount": 15,
       "regionCount": 34,
       "lowestMonthlyPlanName": "Google AI Pro (5 TB)",
-      "lowestMonthlyCny": 114.51,
-      "lowestMonthlyUsd": 17.07,
+      "lowestMonthlyCny": 114.62,
+      "lowestMonthlyUsd": 17.08,
       "lowestMonthlyRegionCode": "BR",
       "lowestMonthlyRegionName": "巴西",
-      "usMonthlyCny": 134.1,
+      "usMonthlyCny": 134.17,
       "maxSavingsPercent": 34,
-      "lastCollectedAt": "2026-12-21T10:23:07.052Z"
+      "lastCollectedAt": "2026-12-22T10:23:43.495Z"
     },
     {
       "appStoreId": "6670324846",
@@ -59,13 +59,13 @@
       "planCount": 11,
       "regionCount": 33,
       "lowestMonthlyPlanName": "SuperGrok",
-      "lowestMonthlyCny": 169.71,
-      "lowestMonthlyUsd": 25.3,
+      "lowestMonthlyCny": 169.53,
+      "lowestMonthlyUsd": 25.26,
       "lowestMonthlyRegionCode": "TR",
       "lowestMonthlyRegionName": "土耳其",
-      "usMonthlyCny": 201.25,
+      "usMonthlyCny": 201.36,
       "maxSavingsPercent": 37,
-      "lastCollectedAt": "2026-12-21T10:23:07.052Z"
+      "lastCollectedAt": "2026-12-22T10:23:43.495Z"
     },
     {
       "appStoreId": "1668000334",
@@ -75,13 +75,13 @@
       "planCount": 9,
       "regionCount": 34,
       "lowestMonthlyPlanName": "Perplexity Pro",
-      "lowestMonthlyCny": 104.44,
-      "lowestMonthlyUsd": 15.57,
+      "lowestMonthlyCny": 104.33,
+      "lowestMonthlyUsd": 15.54,
       "lowestMonthlyRegionCode": "TR",
       "lowestMonthlyRegionName": "土耳其",
-      "usMonthlyCny": 134.17,
-      "maxSavingsPercent": 46,
-      "lastCollectedAt": "2026-12-21T10:23:07.052Z"
+      "usMonthlyCny": 134.24,
+      "maxSavingsPercent": 47,
+      "lastCollectedAt": "2026-12-22T10:23:43.495Z"
     },
     {
       "appStoreId": "1640745955",
@@ -91,13 +91,13 @@
       "planCount": 6,
       "regionCount": 28,
       "lowestMonthlyPlanName": "Poe Monthly Subscription",
-      "lowestMonthlyCny": 104.44,
-      "lowestMonthlyUsd": 15.57,
+      "lowestMonthlyCny": 104.33,
+      "lowestMonthlyUsd": 15.54,
       "lowestMonthlyRegionCode": "TR",
       "lowestMonthlyRegionName": "土耳其",
-      "usMonthlyCny": 134.1,
-      "maxSavingsPercent": 46,
-      "lastCollectedAt": "2026-12-21T10:23:07.052Z"
+      "usMonthlyCny": 134.17,
+      "maxSavingsPercent": 47,
+      "lastCollectedAt": "2026-12-22T10:23:43.495Z"
     },
     {
       "appStoreId": "1232780281",
@@ -107,13 +107,13 @@
       "planCount": 4,
       "regionCount": 34,
       "lowestMonthlyPlanName": "Notion – Plus 月度计划",
-      "lowestMonthlyCny": 65.27,
-      "lowestMonthlyUsd": 9.73,
+      "lowestMonthlyCny": 65.2,
+      "lowestMonthlyUsd": 9.71,
       "lowestMonthlyRegionCode": "TR",
       "lowestMonthlyRegionName": "土耳其",
-      "usMonthlyCny": 80.43,
-      "maxSavingsPercent": 44,
-      "lastCollectedAt": "2026-12-21T10:23:07.052Z"
+      "usMonthlyCny": 80.48,
+      "maxSavingsPercent": 45,
+      "lastCollectedAt": "2026-12-22T10:23:43.495Z"
     }
   ]
 }
