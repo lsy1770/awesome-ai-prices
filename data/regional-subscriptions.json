@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:54:33.081Z",
+  "generatedAt": "2026-12-25T07:12:25.908Z",
   "source": "https://aipricedb.com",
   "limit": 15,
   "apps": [
@@ -11,13 +11,13 @@
       "planCount": 11,
       "regionCount": 32,
       "lowestMonthlyPlanName": "ChatGPT Plus",
-      "lowestMonthlyCny": 104.33,
-      "lowestMonthlyUsd": 15.54,
+      "lowestMonthlyCny": 104.37,
+      "lowestMonthlyUsd": 15.55,
       "lowestMonthlyRegionCode": "PH",
       "lowestMonthlyRegionName": "菲律宾",
-      "usMonthlyCny": 134.18,
+      "usMonthlyCny": 134.16,
       "maxSavingsPercent": 46,
-      "lastCollectedAt": "2026-12-23T10:24:17.724Z"
+      "lastCollectedAt": "2026-12-24T10:25:04.341Z"
     },
     {
       "appStoreId": "6473753684",
@@ -27,13 +27,13 @@
       "planCount": 14,
       "regionCount": 32,
       "lowestMonthlyPlanName": "Claude Pro - Monthly",
-      "lowestMonthlyCny": 118.94,
+      "lowestMonthlyCny": 118.9,
       "lowestMonthlyUsd": 17.72,
       "lowestMonthlyRegionCode": "PK",
       "lowestMonthlyRegionName": "巴基斯坦",
-      "usMonthlyCny": 134.25,
-      "maxSavingsPercent": 39,
-      "lastCollectedAt": "2026-12-23T10:24:17.724Z"
+      "usMonthlyCny": 134.23,
+      "maxSavingsPercent": 38,
+      "lastCollectedAt": "2026-12-24T10:25:04.341Z"
     },
     {
       "appStoreId": "6477489729",
@@ -43,13 +43,13 @@
       "planCount": 15,
       "regionCount": 34,
       "lowestMonthlyPlanName": "Google AI Pro (5 TB)",
-      "lowestMonthlyCny": 114.94,
-      "lowestMonthlyUsd": 17.12,
+      "lowestMonthlyCny": 115.05,
+      "lowestMonthlyUsd": 17.14,
       "lowestMonthlyRegionCode": "BR",
       "lowestMonthlyRegionName": "巴西",
-      "usMonthlyCny": 134.18,
+      "usMonthlyCny": 134.16,
       "maxSavingsPercent": 34,
-      "lastCollectedAt": "2026-12-23T10:24:17.724Z"
+      "lastCollectedAt": "2026-12-24T10:25:04.341Z"
     },
     {
       "appStoreId": "6670324846",
@@ -59,13 +59,13 @@
       "planCount": 11,
       "regionCount": 33,
       "lowestMonthlyPlanName": "SuperGrok",
-      "lowestMonthlyCny": 169.49,
-      "lowestMonthlyUsd": 25.25,
+      "lowestMonthlyCny": 169.15,
+      "lowestMonthlyUsd": 25.2,
       "lowestMonthlyRegionCode": "TR",
       "lowestMonthlyRegionName": "土耳其",
-      "usMonthlyCny": 201.37,
+      "usMonthlyCny": 201.34,
       "maxSavingsPercent": 37,
-      "lastCollectedAt": "2026-12-23T10:24:17.724Z"
+      "lastCollectedAt": "2026-12-24T10:25:04.341Z"
     },
     {
       "appStoreId": "1668000334",
@@ -75,13 +75,13 @@
       "planCount": 9,
       "regionCount": 34,
       "lowestMonthlyPlanName": "Perplexity Pro",
-      "lowestMonthlyCny": 104.3,
-      "lowestMonthlyUsd": 15.54,
+      "lowestMonthlyCny": 104.09,
+      "lowestMonthlyUsd": 15.51,
       "lowestMonthlyRegionCode": "TR",
       "lowestMonthlyRegionName": "土耳其",
-      "usMonthlyCny": 134.25,
+      "usMonthlyCny": 134.23,
       "maxSavingsPercent": 46,
-      "lastCollectedAt": "2026-12-23T10:24:17.724Z"
+      "lastCollectedAt": "2026-12-24T10:25:04.341Z"
     },
     {
       "appStoreId": "1640745955",
@@ -91,13 +91,13 @@
       "planCount": 6,
       "regionCount": 28,
       "lowestMonthlyPlanName": "Poe Monthly Subscription",
-      "lowestMonthlyCny": 104.3,
-      "lowestMonthlyUsd": 15.54,
+      "lowestMonthlyCny": 104.09,
+      "lowestMonthlyUsd": 15.51,
       "lowestMonthlyRegionCode": "TR",
       "lowestMonthlyRegionName": "土耳其",
-      "usMonthlyCny": 134.18,
+      "usMonthlyCny": 134.16,
       "maxSavingsPercent": 46,
-      "lastCollectedAt": "2026-12-23T10:24:17.724Z"
+      "lastCollectedAt": "2026-12-24T10:25:04.341Z"
     },
     {
       "appStoreId": "1232780281",
@@ -107,13 +107,13 @@
       "planCount": 4,
       "regionCount": 34,
       "lowestMonthlyPlanName": "Notion – Plus 月度计划",
-      "lowestMonthlyCny": 65.19,
-      "lowestMonthlyUsd": 9.71,
+      "lowestMonthlyCny": 65.06,
+      "lowestMonthlyUsd": 9.69,
       "lowestMonthlyRegionCode": "TR",
       "lowestMonthlyRegionName": "土耳其",
-      "usMonthlyCny": 80.48,
+      "usMonthlyCny": 80.47,
       "maxSavingsPercent": 44,
-      "lastCollectedAt": "2026-12-23T10:24:17.724Z"
+      "lastCollectedAt": "2026-12-24T10:25:04.341Z"
     }
   ]
 }
