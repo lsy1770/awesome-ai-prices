@@ -1,22 +1,9 @@
 {
-  "generatedAt": "2026-12-25T07:12:25.908Z",
+  "generatedAt": "2026-12-26T06:52:09.569Z",
   "usdToCnyRate": 7.2,
   "source": "https://aipricedb.com",
   "limit": 15,
   "products": [
-    {
-      "slug": "claude-free",
-      "family": "claude",
-      "productName": "Claude Free",
-      "offerCount": 9,
-      "sourceCount": 7,
-      "lowestCny": 1.79,
-      "lowestOriginalAmount": 1.79,
-      "lowestOriginalCurrency": "CNY",
-      "lowestForm": "ready-account",
-      "lowestProvider": "戏梦低价货源",
-      "latestObservedAt": "2026-12-25T06:35:38.092Z"
-    },
     {
       "slug": "plus-half",
       "family": "chatgpt",
@@ -28,46 +15,46 @@
       "lowestOriginalCurrency": "CNY",
       "lowestForm": "ready-account",
       "lowestProvider": "旧梦 AI小铺",
-      "latestObservedAt": "2026-12-25T06:55:24.154Z"
+      "latestObservedAt": "2026-12-26T06:36:34.790Z"
     },
     {
       "slug": "chatgpt-free",
       "family": "chatgpt",
       "productName": "ChatGPT Free",
-      "offerCount": 7,
-      "sourceCount": 4,
-      "lowestCny": 1.07,
-      "lowestOriginalAmount": 1.07,
+      "offerCount": 8,
+      "sourceCount": 5,
+      "lowestCny": 1,
+      "lowestOriginalAmount": 1,
       "lowestOriginalCurrency": "CNY",
       "lowestForm": "ready-account",
-      "lowestProvider": "蓝胖转售ai",
-      "latestObservedAt": "2026-12-25T06:37:24.387Z"
+      "lowestProvider": "FT",
+      "latestObservedAt": "2026-12-26T04:23:39.654Z"
+    },
+    {
+      "slug": "claude-free",
+      "family": "claude",
+      "productName": "Claude Free",
+      "offerCount": 8,
+      "sourceCount": 6,
+      "lowestCny": 1.79,
+      "lowestOriginalAmount": 1.79,
+      "lowestOriginalCurrency": "CNY",
+      "lowestForm": "ready-account",
+      "lowestProvider": "戏梦低价货源",
+      "latestObservedAt": "2026-12-26T06:43:15.921Z"
     },
     {
       "slug": "codex-free",
       "family": "codex",
       "productName": "Codex Free",
-      "offerCount": 7,
-      "sourceCount": 7,
+      "offerCount": 4,
+      "sourceCount": 3,
       "lowestCny": 1.08,
       "lowestOriginalAmount": 1.08,
       "lowestOriginalCurrency": "CNY",
       "lowestForm": "ready-account",
       "lowestProvider": "token的小店",
-      "latestObservedAt": "2026-12-25T06:20:47.874Z"
-    },
-    {
-      "slug": "codex-team-k12",
-      "family": "codex",
-      "productName": "Codex Team K12",
-      "offerCount": 3,
-      "sourceCount": 3,
-      "lowestCny": 1.91,
-      "lowestOriginalAmount": 1.91,
-      "lowestOriginalCurrency": "CNY",
-      "lowestForm": "ready-account",
-      "lowestProvider": "戏梦低价货源",
-      "latestObservedAt": "2026-12-25T03:25:56.047Z"
+      "latestObservedAt": "2026-12-26T04:58:53.082Z"
     },
     {
       "slug": "chatgpt-plus",
@@ -80,7 +67,7 @@
       "lowestOriginalCurrency": "CNY",
       "lowestForm": "cdk",
       "lowestProvider": "AI小墨",
-      "latestObservedAt": "2026-12-25T06:17:37.761Z"
+      "latestObservedAt": "2026-12-26T06:35:45.603Z"
     },
     {
       "slug": "codex",
@@ -88,116 +75,129 @@
       "productName": "Codex",
       "offerCount": 1,
       "sourceCount": 1,
-      "lowestCny": 2.4,
-      "lowestOriginalAmount": 2.4,
+      "lowestCny": 2.42,
+      "lowestOriginalAmount": 2.42,
       "lowestOriginalCurrency": "CNY",
       "lowestForm": "cdk",
       "lowestProvider": "Nono小店",
-      "latestObservedAt": "2026-12-24T07:58:55.131Z"
+      "latestObservedAt": "2026-12-26T04:01:54.961Z"
     },
     {
-      "slug": "plus-0",
-      "family": "chatgpt",
-      "productName": "Plus 0",
+      "slug": "codex-team-k12",
+      "family": "codex",
+      "productName": "Codex Team K12",
       "offerCount": 1,
       "sourceCount": 1,
-      "lowestCny": 2.5,
-      "lowestOriginalAmount": 2.5,
+      "lowestCny": 1.91,
+      "lowestOriginalAmount": 1.91,
       "lowestOriginalCurrency": "CNY",
       "lowestForm": "ready-account",
-      "lowestProvider": "AI小墨",
-      "latestObservedAt": "2026-12-24T18:22:57.826Z"
+      "lowestProvider": "戏梦低价货源",
+      "latestObservedAt": "2026-12-25T03:25:28.518Z"
     },
     {
       "slug": "outlook",
       "family": "email",
       "productName": "Outlook",
-      "offerCount": 17,
-      "sourceCount": 10,
+      "offerCount": 13,
+      "sourceCount": 8,
       "lowestCny": 1,
       "lowestOriginalAmount": 1,
       "lowestOriginalCurrency": "CNY",
       "lowestForm": "ready-account",
       "lowestProvider": "自行车 Ai 店铺",
-      "latestObservedAt": "2026-12-25T06:55:24.154Z"
+      "latestObservedAt": "2026-12-26T05:48:35.210Z"
     },
     {
       "slug": "gmail",
       "family": "email",
       "productName": "Gmail",
-      "offerCount": 14,
-      "sourceCount": 8,
+      "offerCount": 12,
+      "sourceCount": 7,
       "lowestCny": 1.08,
       "lowestOriginalAmount": 1.08,
       "lowestOriginalCurrency": "CNY",
       "lowestForm": "ready-account",
       "lowestProvider": "蓝胖转售ai",
-      "latestObservedAt": "2026-12-25T06:38:02.927Z"
+      "latestObservedAt": "2026-12-26T06:23:21.634Z"
     },
     {
       "slug": "sms",
       "family": "sms",
       "productName": "Sms",
-      "offerCount": 4,
-      "sourceCount": 3,
+      "offerCount": 5,
+      "sourceCount": 4,
       "lowestCny": 1.8,
       "lowestOriginalAmount": 1.8,
       "lowestOriginalCurrency": "CNY",
       "lowestForm": "ready-account",
       "lowestProvider": "Hug AI",
-      "latestObservedAt": "2026-12-25T06:20:47.874Z"
+      "latestObservedAt": "2026-12-26T04:58:53.082Z"
     },
     {
-      "slug": "ai-f54b7d1f50eb750b89bcb969873f7c06fe13b6fd",
-      "family": "email",
-      "productName": "Ai F54b7d1f50eb750b89bcb969873f7c06fe13b6fd",
-      "offerCount": 3,
+      "slug": "ai-bbd9459ee3dd683651ada3e54b79711c186de778",
+      "family": "muse",
+      "productName": "Ai Bbd9459ee3dd683651ada3e54b79711c186de778",
+      "offerCount": 4,
       "sourceCount": 3,
-      "lowestCny": 1.13,
-      "lowestOriginalAmount": 1.13,
+      "lowestCny": 1,
+      "lowestOriginalAmount": 1,
       "lowestOriginalCurrency": "CNY",
       "lowestForm": "ready-account",
-      "lowestProvider": "葫芦娃",
-      "latestObservedAt": "2026-12-24T19:33:07.100Z"
-    },
-    {
-      "slug": "ai-142566b86c879837e80ea866ac7c598d2ded9c5e",
-      "family": "email",
-      "productName": "Ai 142566b86c879837e80ea866ac7c598d2ded9c5e",
-      "offerCount": 2,
-      "sourceCount": 2,
-      "lowestCny": 1.5,
-      "lowestOriginalAmount": 1.5,
-      "lowestOriginalCurrency": "CNY",
-      "lowestForm": "ready-account",
-      "lowestProvider": "邮箱鸭",
-      "latestObservedAt": "2026-12-23T12:29:18.816Z"
+      "lowestProvider": "muse批发",
+      "latestObservedAt": "2026-12-26T04:00:34.683Z"
     },
     {
       "slug": "icloud-mail",
       "family": "email",
       "productName": "Icloud Mail",
-      "offerCount": 2,
-      "sourceCount": 2,
+      "offerCount": 3,
+      "sourceCount": 3,
       "lowestCny": 1.8,
       "lowestOriginalAmount": 1.8,
       "lowestOriginalCurrency": "CNY",
       "lowestForm": "ready-account",
       "lowestProvider": "精选好货AI",
-      "latestObservedAt": "2026-12-25T06:00:59.924Z"
+      "latestObservedAt": "2026-12-26T04:39:46.411Z"
     },
     {
-      "slug": "residential-proxy",
-      "family": "residential-proxy",
-      "productName": "Residential Proxy",
+      "slug": "ai-b26fc881d5dfc04fef3abefbb199ba601c4ea8f9",
+      "family": "email",
+      "productName": "Ai B26fc881d5dfc04fef3abefbb199ba601c4ea8f9",
+      "offerCount": 2,
+      "sourceCount": 1,
+      "lowestCny": 1.5,
+      "lowestOriginalAmount": 1.5,
+      "lowestOriginalCurrency": "CNY",
+      "lowestForm": "ready-account",
+      "lowestProvider": "橘子ai",
+      "latestObservedAt": "2026-12-26T04:23:39.654Z"
+    },
+    {
+      "slug": "ai-ce58753e285e0332531fa5f4489f8e71b45e3fd9",
+      "family": "muse",
+      "productName": "Ai Ce58753e285e0332531fa5f4489f8e71b45e3fd9",
       "offerCount": 2,
       "sourceCount": 2,
-      "lowestCny": 2.97,
-      "lowestOriginalAmount": 2.97,
+      "lowestCny": 3,
+      "lowestOriginalAmount": 3,
+      "lowestOriginalCurrency": "CNY",
+      "lowestForm": "ready-account",
+      "lowestProvider": "古法卡商",
+      "latestObservedAt": "2026-12-26T04:00:55.621Z"
+    },
+    {
+      "slug": "ai-0581ca3bdaa73fb06691d2e334c26352bd38ab52",
+      "family": "muse",
+      "productName": "Ai 0581ca3bdaa73fb06691d2e334c26352bd38ab52",
+      "offerCount": 1,
+      "sourceCount": 1,
+      "lowestCny": 3,
+      "lowestOriginalAmount": 3,
       "lowestOriginalCurrency": "CNY",
       "lowestForm": "cdk",
-      "lowestProvider": "奶小崽专卖小铺",
-      "latestObservedAt": "2026-12-25T06:24:27.554Z"
+      "lowestProvider": "哈哈的小店",
+      "latestObservedAt": "2026-12-26T04:39:46.411Z"
     }
   ]
 }
