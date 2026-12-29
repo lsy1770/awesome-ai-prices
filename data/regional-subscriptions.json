@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:34:59.420Z",
+  "generatedAt": "2026-12-29T07:48:52.202Z",
   "source": "https://aipricedb.com",
   "limit": 15,
   "apps": [
@@ -11,13 +11,13 @@
       "planCount": 11,
       "regionCount": 32,
       "lowestMonthlyPlanName": "ChatGPT Plus",
-      "lowestMonthlyCny": 104.25,
+      "lowestMonthlyCny": 104.17,
       "lowestMonthlyUsd": 15.58,
       "lowestMonthlyRegionCode": "PH",
       "lowestMonthlyRegionName": "菲律宾",
-      "usMonthlyCny": 133.74,
+      "usMonthlyCny": 133.65,
       "maxSavingsPercent": 47,
-      "lastCollectedAt": "2026-12-27T10:26:02.228Z"
+      "lastCollectedAt": "2026-12-28T10:26:25.690Z"
     },
     {
       "appStoreId": "6473753684",
@@ -27,13 +27,13 @@
       "planCount": 14,
       "regionCount": 32,
       "lowestMonthlyPlanName": "Claude Pro - Monthly",
-      "lowestMonthlyCny": 118.59,
-      "lowestMonthlyUsd": 17.73,
+      "lowestMonthlyCny": 118.42,
+      "lowestMonthlyUsd": 17.71,
       "lowestMonthlyRegionCode": "PK",
       "lowestMonthlyRegionName": "巴基斯坦",
-      "usMonthlyCny": 133.81,
-      "maxSavingsPercent": 39,
-      "lastCollectedAt": "2026-12-27T10:26:02.228Z"
+      "usMonthlyCny": 133.71,
+      "maxSavingsPercent": 40,
+      "lastCollectedAt": "2026-12-28T10:26:25.690Z"
     },
     {
       "appStoreId": "6477489729",
@@ -43,13 +43,13 @@
       "planCount": 15,
       "regionCount": 33,
       "lowestMonthlyPlanName": "Google AI Pro (5 TB)",
-      "lowestMonthlyCny": 114.78,
-      "lowestMonthlyUsd": 17.16,
+      "lowestMonthlyCny": 114.69,
+      "lowestMonthlyUsd": 17.15,
       "lowestMonthlyRegionCode": "BR",
       "lowestMonthlyRegionName": "巴西",
-      "usMonthlyCny": 133.74,
+      "usMonthlyCny": 133.65,
       "maxSavingsPercent": 34,
-      "lastCollectedAt": "2026-12-27T10:26:02.228Z"
+      "lastCollectedAt": "2026-12-28T10:26:25.690Z"
     },
     {
       "appStoreId": "6670324846",
@@ -59,13 +59,13 @@
       "planCount": 11,
       "regionCount": 33,
       "lowestMonthlyPlanName": "SuperGrok",
-      "lowestMonthlyCny": 168.39,
+      "lowestMonthlyCny": 168.27,
       "lowestMonthlyUsd": 25.17,
       "lowestMonthlyRegionCode": "TR",
       "lowestMonthlyRegionName": "土耳其",
-      "usMonthlyCny": 200.71,
+      "usMonthlyCny": 200.57,
       "maxSavingsPercent": 37,
-      "lastCollectedAt": "2026-12-27T10:26:02.228Z"
+      "lastCollectedAt": "2026-12-28T10:26:25.690Z"
     },
     {
       "appStoreId": "1668000334",
@@ -75,13 +75,13 @@
       "planCount": 9,
       "regionCount": 34,
       "lowestMonthlyPlanName": "Perplexity Pro",
-      "lowestMonthlyCny": 103.63,
+      "lowestMonthlyCny": 103.55,
       "lowestMonthlyUsd": 15.49,
       "lowestMonthlyRegionCode": "TR",
       "lowestMonthlyRegionName": "土耳其",
-      "usMonthlyCny": 133.81,
+      "usMonthlyCny": 133.71,
       "maxSavingsPercent": 47,
-      "lastCollectedAt": "2026-12-27T10:26:02.228Z"
+      "lastCollectedAt": "2026-12-28T10:26:25.690Z"
     },
     {
       "appStoreId": "1640745955",
@@ -91,13 +91,13 @@
       "planCount": 6,
       "regionCount": 28,
       "lowestMonthlyPlanName": "Poe Monthly Subscription",
-      "lowestMonthlyCny": 103.63,
+      "lowestMonthlyCny": 103.55,
       "lowestMonthlyUsd": 15.49,
       "lowestMonthlyRegionCode": "TR",
       "lowestMonthlyRegionName": "土耳其",
-      "usMonthlyCny": 133.74,
+      "usMonthlyCny": 133.65,
       "maxSavingsPercent": 47,
-      "lastCollectedAt": "2026-12-27T10:26:02.228Z"
+      "lastCollectedAt": "2026-12-28T10:26:25.690Z"
     },
     {
       "appStoreId": "1232780281",
@@ -107,13 +107,13 @@
       "planCount": 4,
       "regionCount": 34,
       "lowestMonthlyPlanName": "Notion – Plus 月度计划",
-      "lowestMonthlyCny": 64.77,
+      "lowestMonthlyCny": 64.72,
       "lowestMonthlyUsd": 9.68,
       "lowestMonthlyRegionCode": "TR",
       "lowestMonthlyRegionName": "土耳其",
-      "usMonthlyCny": 80.22,
+      "usMonthlyCny": 80.16,
       "maxSavingsPercent": 45,
-      "lastCollectedAt": "2026-12-27T10:26:02.228Z"
+      "lastCollectedAt": "2026-12-28T10:26:25.690Z"
     }
   ]
 }
