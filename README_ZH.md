@@ -139,6 +139,7 @@
 - **New API / One API 倍率计价**：按行业基准 `1x = $2.00 / 1M 输入 Token` 叠加分组倍率与充值倍率统一折算。
 - **高输出倍率提示（`⚠️`）**：当输出倍率超过 `10x` 时自动标记。
 - **更新频率**：榜单每天北京时间 `09:00` 自动刷新；如需查看全量实时报价、近 7 天端点可用率与原始来源，请访问 [aipricedb.com](https://aipricedb.com?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices_zh)。
+- **AI Agent / 大模型实时索引**：结构化纯文本实时价格索引见 [`https://aipricedb.com/llms.txt`](https://aipricedb.com/llms.txt)。
 
 </details>
 

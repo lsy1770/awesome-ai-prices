@@ -36,6 +36,39 @@ const SITE_FORM_LABELS = {
   "api-transit": { zh: "API 中转", en: "API Gateway" },
 };
 
+const NON_AI_FAMILIES = new Set([
+  "sms",
+  "email",
+  "virtual-card",
+  "residential-proxy",
+  "gift-card",
+  "telegram",
+  "other",
+]);
+const GENERATED_HASH_TIER_PATTERN = /^ai-[0-9a-f]{16,}$/i;
+const EN_REGION_NAMES = new Intl.DisplayNames(["en"], { type: "region" });
+
+function formatRegionLabel(regionCode, regionName, isZh) {
+  if (!regionCode) return "—";
+  const code = String(regionCode).toUpperCase();
+  if (isZh) {
+    return `${escapeMd(regionName || code)} (${escapeMd(code)})`;
+  }
+  let enName = code;
+  try {
+    enName = EN_REGION_NAMES.of(code) || code;
+  } catch {
+    enName = code;
+  }
+  return `${escapeMd(enName)} (${escapeMd(code)})`;
+}
+
+function formatPlanNameForLocale(planName, isZh) {
+  if (!planName) return "—";
+  const raw = String(planName);
+  return isZh ? raw : raw.replace(/月度计划/g, "Monthly").replace(/年度计划/g, "Yearly");
+}
+
 const CORE_PRODUCT_FAMILIES = new Set([
   "chatgpt",
   "claude",
@@ -318,7 +351,7 @@ export function buildSiteLowestOffersSnapshot(
     const family = String(offer.productFamily || "").trim().toLowerCase();
     const tier = offer.productTier ? String(offer.productTier).trim().toLowerCase() : null;
     const form = String(offer.productForm || "").trim().toLowerCase();
-    if (!family || family === "other" || (tier && tier.endsWith("-other"))) continue;
+    if (!family || NON_AI_FAMILIES.has(family) || (tier && (tier.endsWith("-other") || GENERATED_HASH_TIER_PATTERN.test(tier)))) continue;
     if (!SITE_FORM_LABELS[form]) continue;
 
     const amountMinor = Number(offer.price?.amountMinor);
@@ -326,6 +359,7 @@ export function buildSiteLowestOffersSnapshot(
     if (!Number.isFinite(amountMinor) || amountMinor <= 0 || (currency !== "CNY" && currency !== "USD")) continue;
 
     const cnyPrice = currency === "CNY" ? amountMinor / 100 : (amountMinor / 100) * rate;
+    if (cnyPrice < 1) continue;
     const productSlug = tier || family;
 
     let entry = byProduct.get(productSlug);
@@ -466,7 +500,7 @@ export function renderStatsDashboard(modelsSnap, appsSnap, offersSnap, locale = 
   }
 
   const modelStat = topModel && topOffer
-    ? `**${escapeMd(topModel.displayModel)}**<br>From **${formatCny(topOffer.inputCnyPerMillion)}/1M** (${topModel.channelCount} gateways)`
+    ? `**${escapeMd(topModel.displayModel)}**<br>From **${formatCny(topOffer.inputCnyPerMillion)}/1M** (${topModel.channelCount} ${topModel.channelCount === 1 ? "gateway" : "gateways"})`
     : "Updates after first sync";
   const appStat = bestApp
     ? `**${escapeMd(bestApp.name)}**<br>From **${formatCny(bestApp.lowestMonthlyCny)}/mo** (**-${bestApp.maxSavingsPercent}%** vs US)`
@@ -535,9 +569,8 @@ export function renderRegionalAppPricesTable(snapshot, locale = "en") {
 
   const rows = snapshot.apps.map((app) => {
     const appUrl = `${SITE_URL}${prefix}/app-prices/${encodeURIComponent(app.appStoreId)}?utm_source=github&utm_medium=readme&utm_campaign=${utmCampaign}`;
-    const regionLabel = app.lowestMonthlyRegionCode
-      ? `${escapeMd(app.lowestMonthlyRegionName || app.lowestMonthlyRegionCode)} (${escapeMd(app.lowestMonthlyRegionCode)})`
-      : "—";
+    const regionLabel = formatRegionLabel(app.lowestMonthlyRegionCode, app.lowestMonthlyRegionName, isZh);
+    const planLabel = escapeMd(formatPlanNameForLocale(app.lowestMonthlyPlanName, isZh));
     const lowStr =
       app.lowestMonthlyUsd !== null
         ? `**${formatCny(app.lowestMonthlyCny)}** ($${app.lowestMonthlyUsd.toFixed(2)})`
@@ -546,7 +579,7 @@ export function renderRegionalAppPricesTable(snapshot, locale = "en") {
     const saveStr = app.maxSavingsPercent !== null && app.maxSavingsPercent > 0 ? `🔥 **-${app.maxSavingsPercent}%**` : "—";
     const more = isZh ? `[对比 ${app.regionCount} 个地区](${appUrl})` : `[Compare ${app.regionCount} regions](${appUrl})`;
 
-    return `| [**${escapeMd(app.name)}**](${appUrl}) | ${escapeMd(app.lowestMonthlyPlanName || "—")} | ${regionLabel} | ${lowStr} | ${usStr} | ${saveStr} | ${more} |`;
+    return `| [**${escapeMd(app.name)}**](${appUrl}) | ${planLabel} | ${regionLabel} | ${lowStr} | ${usStr} | ${saveStr} | ${more} |`;
   });
 
   return `${columns}\n${rows.join("\n")}`;
@@ -640,13 +673,13 @@ async function fetchRegionalApps({ apiBaseUrl, apiKey }) {
   return Array.isArray(payload?.data?.items) ? payload.data.items : [];
 }
 
-async function fetchSiteOffers({ apiBaseUrl, apiKey, maxPages = 8 }) {
+async function fetchSiteOffers({ apiBaseUrl, apiKey, maxPages = 10 }) {
   const base = apiBaseUrl.replace(/\/+$/, "");
   const pageSize = 50;
   const allOffers = [];
   for (let page = 1; page <= maxPages; page += 1) {
     const payload = await fetchJson(
-      `${base}/api/v1/offers?pagination=1&stock=available&pageSize=${pageSize}&page=${page}`,
+      `${base}/api/v1/offers?pagination=1&stock=available&sort=recommended&age=72&pageSize=${pageSize}&page=${page}`,
       apiKey,
     );
     const pageData = payload?.data;

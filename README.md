@@ -139,6 +139,7 @@
 - **One API / New API Multiplier Quotes**: Converted using the standard `1x = $2.00 / 1M input tokens` base with group and recharge multipliers applied.
 - **High Output Ratio Flag (`⚠️`)**: Highlights quotes whose output/input multiplier exceeds `10x`.
 - **Update Cadence**: Price tables refresh automatically every day at `01:00 UTC` (`09:00 Asia/Shanghai`). For full live records, 7-day uptime history, and source evidence, visit [aipricedb.com](https://aipricedb.com?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices).
+- **LLM & Agent Feed**: Machine-readable live pricing index available at [`https://aipricedb.com/llms.txt`](https://aipricedb.com/llms.txt).
 
 </details>
 

@@ -222,6 +222,9 @@ test("buildRegionalAppPricesSnapshot and buildSiteLowestOffersSnapshot aggregate
   assert.match(appsZh, /https:\/\/aipricedb\.com\/app-prices\/6448311069\?utm_source=github/);
   assert.match(appsZh, /-32%/);
   assert.match(appsZh, /¥98\.00/);
+  const appsEn = renderRegionalAppPricesTable(appsSnap, "en");
+  assert.match(appsEn, /Nigeria \(NG\)/);
+  assert.doesNotMatch(appsEn, /尼日利亚/);
 
   const offersSnap = buildSiteLowestOffersSnapshot([
     {
@@ -252,6 +255,36 @@ test("buildRegionalAppPricesSnapshot and buildSiteLowestOffersSnapshot aggregate
       availability: "unavailable",
       demo: false,
       price: { amountMinor: 100, currency: "CNY", period: "month" },
+      observedAt: "2026-12-08T00:10:00.000Z",
+    },
+    {
+      productFamily: "sms",
+      productTier: null,
+      productForm: "ready-account",
+      provider: "SMS Shop",
+      availability: "available",
+      demo: false,
+      price: { amountMinor: 150, currency: "CNY", period: "once" },
+      observedAt: "2026-12-08T00:10:00.000Z",
+    },
+    {
+      productFamily: "chatgpt",
+      productTier: "ai-e218a58756e4f44b972052184bde2298358967ea",
+      productForm: "cdk",
+      provider: "Hash Tier Shop",
+      availability: "available",
+      demo: false,
+      price: { amountMinor: 300, currency: "CNY", period: "once" },
+      observedAt: "2026-12-08T00:10:00.000Z",
+    },
+    {
+      productFamily: "chatgpt",
+      productTier: "chatgpt-plus",
+      productForm: "cdk",
+      provider: "SubYuan Noise",
+      availability: "available",
+      demo: false,
+      price: { amountMinor: 50, currency: "CNY", period: "once" },
       observedAt: "2026-12-08T00:10:00.000Z",
     },
   ]);
