@@ -45,11 +45,11 @@
 ## 📊 Live Snapshot Stats
 
 <!-- AIPRICEDB:STATS:START -->
-<p align="center"><img alt="Models" src="https://img.shields.io/badge/Flagship%20Models-7-0f766e?style=flat-square"> <img alt="Apps" src="https://img.shields.io/badge/Regional%20Apps-7-2563eb?style=flat-square"> <img alt="Products" src="https://img.shields.io/badge/Marketplace%20SKUs-15-7c3aed?style=flat-square"> <img alt="FX" src="https://img.shields.io/badge/FX%20Rate-1%20USD%20%E2%89%88%20%C2%A57.20-334155?style=flat-square"> <img alt="Synced" src="https://img.shields.io/badge/Last%20Sync-2027-01-02%2007%3A22%20UTC-0284c7?style=flat-square"></p>
+<p align="center"><img alt="Models" src="https://img.shields.io/badge/Flagship%20Models-7-0f766e?style=flat-square"> <img alt="Apps" src="https://img.shields.io/badge/Regional%20Apps-7-2563eb?style=flat-square"> <img alt="Products" src="https://img.shields.io/badge/Marketplace%20SKUs-15-7c3aed?style=flat-square"> <img alt="FX" src="https://img.shields.io/badge/FX%20Rate-1%20USD%20%E2%89%88%20%C2%A57.20-334155?style=flat-square"> <img alt="Synced" src="https://img.shields.io/badge/Last%20Sync-2027-01-02%2009%3A40%20UTC-0284c7?style=flat-square"></p>
 
 | 🚀 Top API Highlight | 🌍 Best Regional Saving | 🛒 Marketplace Low | 📡 Sync Coverage |
 | :---: | :---: | :---: | :---: |
-| **gpt-5.5**<br>From **¥4.00/1M** (1 gateways) | **ChatGPT**<br>From **¥103.68/mo** (**-46%** vs US) | **ChatGPT Free**<br>In-stock **¥1.04** (5 sources) | **7** models · **7** apps<br>**1** top gateways · **15** products |
+| **gpt-5.5**<br>From **¥4.00/1M** (1 gateways) | **ChatGPT**<br>From **¥103.68/mo** (**-46%** vs US) | **Plus Half**<br>In-stock **¥1.53** (8 sources) | **7** models · **7** apps<br>**1** top gateways · **15** products |
 <!-- AIPRICEDB:STATS:END -->
 
 ---
@@ -60,7 +60,7 @@
 > Click any model name to view **all gateways, 7-day uptime heartbeat, cache pricing, and live availability** on AIPricedb.
 
 <!-- AIPRICEDB:TOP_MODELS:START -->
-> Last synced: **2027-01-02 07:22 UTC** · Reference FX `1 USD ≈ ¥7.20` · Multiplier gateways converted at `1x = $2.00 / 1M` input (⚠️ marks output ratio > 10x)
+> Last synced: **2027-01-02 09:40 UTC** · Reference FX `1 USD ≈ ¥7.20` · Multiplier gateways converted at `1x = $2.00 / 1M` input (⚠️ marks output ratio > 10x)
 
 | Model | Vendor | #1 Lowest (CNY/1M) | #2 (CNY/1M) | #3 (CNY/1M) | Live & Calculator |
 | --- | --- | --- | --- | --- | --- |
@@ -101,21 +101,21 @@
 <!-- AIPRICEDB:SITE_OFFERS:START -->
 | Product | Lowest In-Stock Price | Lowest Form / Source | In-Stock Offers | All Channels |
 | --- | --- | --- | --- | --- |
-| [**ChatGPT Free**](https://aipricedb.com/prices/chatgpt-free?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.04** | Account · ai批发商 | 11 | [Compare 5 sources](https://aipricedb.com/prices/chatgpt-free?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
-| [**Plus Half**](https://aipricedb.com/prices/plus-half?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.53** | Account · 千冶订阅（16688店） | 11 | [Compare 8 sources](https://aipricedb.com/prices/plus-half?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
+| [**Plus Half**](https://aipricedb.com/prices/plus-half?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.53** | Account · 千冶订阅（16688店） | 12 | [Compare 8 sources](https://aipricedb.com/prices/plus-half?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
+| [**ChatGPT Free**](https://aipricedb.com/prices/chatgpt-free?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.04** | Account · ai批发商 | 10 | [Compare 5 sources](https://aipricedb.com/prices/chatgpt-free?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
 | [**Claude Free**](https://aipricedb.com/prices/claude-free?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.79** | Account · 戏梦低价货源 | 8 | [Compare 6 sources](https://aipricedb.com/prices/claude-free?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
 | [**Codex Free**](https://aipricedb.com/prices/codex-free?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.08** | Account · token的小店 | 4 | [Compare 4 sources](https://aipricedb.com/prices/codex-free?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
-| [**ChatGPT Plus**](https://aipricedb.com/prices/chatgpt-plus?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.00** | CDK · 奥创商城(Ultra Shop） | 2 | [Compare 2 sources](https://aipricedb.com/prices/chatgpt-plus?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
 | [**Codex**](https://aipricedb.com/prices/codex?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥4.00** | CDK · Ai浩宇源头 | 2 | [Compare 2 sources](https://aipricedb.com/prices/codex?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
 | [**Codex API Credit**](https://aipricedb.com/prices/codex-api-credit?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥4.00** | API Credit · FJQZ AI源头 | 1 | [Compare 1 sources](https://aipricedb.com/prices/codex-api-credit?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
-| [**Muse**](https://aipricedb.com/prices/muse?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.70** | Account · token的小店 | 13 | [Compare 11 sources](https://aipricedb.com/prices/muse?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
 | [**Gmail**](https://aipricedb.com/prices/gmail?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.25** | Account · AI订阅源头-Cocos | 12 | [Compare 8 sources](https://aipricedb.com/prices/gmail?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
 | [**Outlook**](https://aipricedb.com/prices/outlook?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.00** | Account · 自行车 Ai 店铺 | 11 | [Compare 7 sources](https://aipricedb.com/prices/outlook?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
+| [**Muse**](https://aipricedb.com/prices/muse?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.70** | Account · token的小店 | 10 | [Compare 8 sources](https://aipricedb.com/prices/muse?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
 | [**Ai E218a58756e4f44b972052184bde2298358967ea**](https://aipricedb.com/prices/ai-e218a58756e4f44b972052184bde2298358967ea?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥3.00** | CDK · 哈哈的小店 | 9 | [Compare 2 sources](https://aipricedb.com/prices/ai-e218a58756e4f44b972052184bde2298358967ea?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
 | [**Deepseek**](https://aipricedb.com/prices/deepseek?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥2.00** | API Credit · zhahetao | 8 | [Compare 1 sources](https://aipricedb.com/prices/deepseek?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
-| [**Ai Bbd9459ee3dd683651ada3e54b79711c186de778**](https://aipricedb.com/prices/ai-bbd9459ee3dd683651ada3e54b79711c186de778?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.30** | Account · kako 源头批发 | 5 | [Compare 5 sources](https://aipricedb.com/prices/ai-bbd9459ee3dd683651ada3e54b79711c186de778?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
+| [**Ai Bbd9459ee3dd683651ada3e54b79711c186de778**](https://aipricedb.com/prices/ai-bbd9459ee3dd683651ada3e54b79711c186de778?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.10** | Account · 旧梦 AI小铺 | 6 | [Compare 6 sources](https://aipricedb.com/prices/ai-bbd9459ee3dd683651ada3e54b79711c186de778?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
 | [**Ai 7b747f9df23e065a4e4806309312168b6d1a5edf**](https://aipricedb.com/prices/ai-7b747f9df23e065a4e4806309312168b6d1a5edf?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥2.07** | Account · token的小店 | 4 | [Compare 4 sources](https://aipricedb.com/prices/ai-7b747f9df23e065a4e4806309312168b6d1a5edf?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
 | [**Sms**](https://aipricedb.com/prices/sms?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥1.80** | Account · Hug AI | 4 | [Compare 3 sources](https://aipricedb.com/prices/sms?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
+| [**Ai Ce58753e285e0332531fa5f4489f8e71b45e3fd9**](https://aipricedb.com/prices/ai-ce58753e285e0332531fa5f4489f8e71b45e3fd9?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) | **¥3.00** | CDK · 古法卡商 | 3 | [Compare 3 sources](https://aipricedb.com/prices/ai-ce58753e285e0332531fa5f4489f8e71b45e3fd9?utm_source=github&utm_medium=readme&utm_campaign=awesome_ai_prices) |
 <!-- AIPRICEDB:SITE_OFFERS:END -->
 
 ---
